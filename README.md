@@ -21,6 +21,30 @@ My interests focus on the application of data analytics, statistical methods and
 
 ## Technical Skills & Areas of Development
 
+
+### Programming & Data Analytics
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+### Data Visualization & Geospatial Analysis
+
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
+
+### Research & Academic Tools
+
+![Scopus](https://img.shields.io/badge/Scopus-E9711C?style=flat-square)
+![Web of Science](https://img.shields.io/badge/Web_of_Science-54286E?style=flat-square)
+![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)
+![Open Science](https://img.shields.io/badge/Open_Science-2471A3?style=flat-square)
+
+
 | Area | Technologies and methodologies |
 |---|---|
 | Programming | Python |
@@ -66,8 +90,9 @@ This profile is being developed as a portfolio of academic and applied projects 
 
 ## Professional & Academic Profiles
 
-- [LinkedIn](https://www.linkedin.com/in/bianca-larrazabal-greppo/)
-- [ORCID](https://orcid.org/0009-0002-9033-1235)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bianca-larrazabal-greppo/)
+
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-9033-1235)
 
 ---
 
