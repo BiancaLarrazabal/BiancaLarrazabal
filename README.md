@@ -77,16 +77,12 @@ Applied research integrating market intelligence, competitive analysis, market s
 
 Institutional repository deposit submitted; publication pending.
 
-## Projects
-
-This profile is being developed as a portfolio of academic and applied projects in Python, data analytics, business intelligence, data visualization and geospatial analysis.
-
 ## Languages
 
 - Spanish — Native
 - English — C2 (Cambridge)
-- German — Beginner
-- Japanese — Beginner
+- German — Beginner (A1.2)
+- Japanese — Beginner (A1.2)
 
 ## Professional & Academic Profiles
 
